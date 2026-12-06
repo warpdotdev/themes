@@ -1,0 +1,25 @@
+# Zacess Deep Contrast Light, from Zacess Themes (MIT): https://github.com/zacesshq/themes
+name: Zacess Deep Contrast Light
+accent: '#0f4a85'
+background: '#ffffff'
+foreground: '#000000'
+details: lighter
+terminal_colors:
+  normal:
+    black: '#000000'
+    red: '#960101'
+    green: '#005519'
+    yellow: '#6d3d00'
+    blue: '#0030cf'
+    magenta: '#840284'
+    cyan: '#025058'
+    white: '#595959'
+  bright:
+    black: '#404040'
+    red: '#a13102'
+    green: '#04653a'
+    yellow: '#6b5503'
+    blue: '#0d00ff'
+    magenta: '#a90276'
+    cyan: '#015b94'
+    white: '#000000'
